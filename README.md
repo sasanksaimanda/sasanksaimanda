@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sasank%20Sai%20Manda&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%7C%20Cloud%20%26%20Security&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%"/>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsEQJhHxv-LC8Xw6oPOZ24XEjLxYxG0ZqMbJH2xIIvLQZQWnD_AtW-LwNM&s=10" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Full-Stack+Engineer+%F0%9F%9A%80;React+%7C+Flask+%7C+Node.js+%7C+PostgreSQL;AWS+%7C+Azure+%7C+Docker+%E2%98%81%EF%B8%8F;AI+%26+Prompt+Engineering+Enthusiast+%F0%9F%A4%96;Guidewire+PolicyCenter+%26+ClaimCenter+Dev;Building+Production-Ready+Software+%F0%9F%94%A5)](https://git.io/typing-svg)
 
