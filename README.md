@@ -147,23 +147,6 @@ fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just
 |---|---|---|
 | End-to-end encrypted messaging with **hybrid AES+RSA**, bcrypt, token auth & real-time unsafe-link detection | Mental wellness task manager using **Google Gemini API** for sentiment-based prioritization & journaling | OCR invoice validator built at Toast — Flask + PostgreSQL backend, migrating to **React.js + Kotlin** |
 | `Flask` `MongoDB` `AES+RSA` `bcrypt` | `React.js` `Flask` `Gemini API` | `Flask` `PostgreSQL` `React.js` `Kotlin` |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sasanksaimanda&show_icons=true&theme=tokyonight&border_color=a78bfa&hide_border=false&count_private=true" height="180"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sasanksaimanda&layout=compact&theme=tokyonight&border_color=a78bfa&hide_border=false" height="180"/>
-
-<br/><br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sasanksaimanda&theme=tokyonight&border=a78bfa" height="180"/>
-
-</div>
-
 ---
 
 ## 🏅 Certifications
