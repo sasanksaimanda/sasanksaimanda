@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sasank--sai--manda-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sasank-sai-manda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sasank--sai--manda-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sasank-sai-manda-4a3383227/)
 [![GitHub](https://img.shields.io/badge/GitHub-sasanksaimanda-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sasanksaimanda)
 [![Email](https://img.shields.io/badge/Email-sasankmanda8%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sasankmanda8@gmail.com)
 
