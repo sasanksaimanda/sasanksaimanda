@@ -18,8 +18,9 @@
 
 ```yaml
 name: Sasank Sai Manda
-location: "Software Engineer @ Cognizant"
-education: "B.Tech Computer Science — VIT-AP (CGPA: 8.34/10)"
+title: "Program Analyst Trainee @ Cognizant"
+location: "Eluru, Andhra Pradesh, India"
+education: "B.Tech Computer Science — VIT-AP (CGPA: 8.37/10)"
 focus:
   - Full-Stack Development (React, Flask, Node.js)
   - Cloud Infrastructure (AWS, Azure)
@@ -30,10 +31,12 @@ currently_learning:
   - Kotlin + React.js microservices architecture
   - Advanced AI model optimization
 certifications:
+  - Guidewire InsuranceSuite Developer — Associate Level (Palisades, 2026 release)
   - Microsoft Cybersecurity Analyst (2024)
-  - Microsoft Azure Administrator (2023)
+  - Microsoft Azure Administrator - AZ-104 (2023)
   - AWS Cloud Practitioner (2023)
   - Prompt Engineering — DeepLearning.AI
+  - Responsive Web Design — freeCodeCamp
 fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just for fun 🔐"
 ```
 
@@ -56,6 +59,7 @@ fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white)
 
 ### ⚙️ Backend & Databases
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
@@ -84,10 +88,10 @@ fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just
 **🏢 Program Analyst Trainee**
 **Cognizant** — *Nov 2025 – Present*
 
-- Engineered Gosu, Java & XML business logic for Guidewire PolicyCenter & ClaimCenter
-- Built integration solutions linking Guidewire with enterprise systems & internal APIs
-- Designed frontend UIs using Guidewire PCF for insurance lifecycle modules
-- SQL-based data validation & Agile technical documentation
+- Engineered and customized business logic in Gosu, Java & XML for Guidewire PolicyCenter & ClaimCenter, supporting end-to-end policy lifecycle rules
+- Designed and modified frontend UIs using Guidewire PCF, enhancing usability and accelerating agent workflows
+- Built integration solutions connecting Guidewire core apps with external enterprise systems & internal APIs, eliminating manual data handoffs
+- Performed SQL-based data validation and produced technical documentation under Agile methodology
 
 </td>
 <td width="50%">
@@ -95,10 +99,10 @@ fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just
 **🍞 Software Engineering Intern**
 **Toast Tab** — *May 2025 – Aug 2025*
 
-- Led AI feasibility research; PoC showed measurable latency reduction & accuracy gains
-- Built full-stack invoice verification tool: Flask + Jinja2 + PostgreSQL
-- Applied advanced prompt engineering for financial document AI optimization
-- Architecting migration to React.js + Kotlin for async rendering
+- Led feasibility research on 3rd-party AI vs. internal model training for invoice processing; delivered a PoC with quantified latency reduction and accuracy gains
+- Applied advanced prompt engineering to optimize AI model behavior for financial document handling, improving extraction accuracy on edge-case invoices
+- Built a full-stack invoice verification tool with Flask, Jinja2 & PostgreSQL, integrated with Toast's pre-production microservices stack
+- Architected migration of the tool to React.js + Kotlin for async UI rendering
 
 </td>
 </tr>
@@ -143,10 +147,11 @@ fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just
 
 <br/>
 
-| 🔐 Secure Chat App | 🤖 AI Task Manager | 📄 Invoice OCR Tool |
-|---|---|---|
-| End-to-end encrypted messaging with **hybrid AES+RSA**, bcrypt, token auth & real-time unsafe-link detection | Mental wellness task manager using **Google Gemini API** for sentiment-based prioritization & journaling | OCR invoice validator built at Toast — Flask + PostgreSQL backend, migrating to **React.js + Kotlin** |
-| `Flask` `MongoDB` `AES+RSA` `bcrypt` | `React.js` `Flask` `Gemini API` | `Flask` `PostgreSQL` `React.js` `Kotlin` |
+| 🔐 Secure Chat App | 🤖 AI Task Manager | 📄 Invoice OCR Verification Platform | 🧾 LLM-Powered OCR Extraction |
+|---|---|---|---|
+| End-to-end encrypted messaging with **hybrid AES+RSA**, bcrypt, token auth & real-time unsafe-link detection | Mental wellness task manager using **Google Gemini API** for sentiment-based prioritization, real-time notifications & journaling | Production-grade platform validating OCR-extracted invoice data against Ground Truth Data — CSV ingestion, invoice-image mapping, side-by-side comparison, manual correction & real-time accuracy recalculation *(built at Toast)* | Prompt engineering pipeline on the Reducto OCR API that raised GTD extraction accuracy to **~95%**, cutting manual corrections *(built at Toast)* |
+| `Flask` `MongoDB` `AES+RSA` `bcrypt` | `React.js` `Flask` `Gemini API` | `Flask` `PostgreSQL` `React.js` | `Reducto API` `Prompt Engineering` |
+
 ---
 
 ## 🏅 Certifications
@@ -155,6 +160,7 @@ fun_fact: "I built an end-to-end encrypted chat app with hybrid AES+RSA — just
 
 | Badge | Certification | Year |
 |---|---|---|
+| 🏛️ | Guidewire InsuranceSuite Developer — Associate Level (Palisades) | 2026 |
 | 🛡️ | Microsoft Cybersecurity Analyst | 2024 |
 | ☁️ | Microsoft Azure Administrator (AZ-104) | 2023 |
 | ⚡ | AWS Cloud Practitioner | 2023 |
